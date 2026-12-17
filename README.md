@@ -1,48 +1,43 @@
-# Hi, I'm Valatris 👋
-### AI Content Producer & Social Media Specialist
+# Latifar
 
-> Helping local businesses, startups, and brands grow with high-converting organic content, short-form video scripting, and smart AI workflows.
+**Nanotechnology & Materials Engineering | Scientific Data Pipelines & Computational Materials**
 
-📂 **[Explore Full Case Studies & Live Deliverables → valatris-works](https://github.com/latifarxrf/valatris-works)**
-
----
-
-## 🚀 What I Do
-
-- **📱 Social Media Management & Strategy:** Monthly content calendars, audience research, and engagement-driven posts.
-- **✍️ Copywriting & Content Creation:** High-converting captions, product storytelling, and brand voice development.
-- **🎬 Short-Form Video Production:** Hook-first scripts for Instagram Reels, TikTok, and YouTube Shorts (faceless & dynamic styles).
-- **🤖 AI-Powered Content Systems:** Multi-agent workflows for automated market research, trend analysis, and content batching.
+I build reproducible Python data pipelines that bridge physical materials engineering with modern data practices—turning raw molecular dynamics trajectories, characterization instrument exports, and experimental campaigns into validated datasets and publication-grade diagnostics.
 
 ---
 
-## 📂 Featured Case Studies & Works
+### Focus Areas
 
-| Project / Client | Niche | Focus | Deliverables & Link |
-|---|---|---|---|
-| **Dapur Bu Tini** | F&B / Cloud Kitchen | Organic Launch & Reels | [Lihat Studi Kasus Lengkap →](https://github.com/latifarxrf/valatris-works#1-case-study-dapur-bu-tini-fb--cloud-kitchen) |
-| **Retail & UMKM Retainer** | Local Business | Growth & Copywriting | [Lihat Solusi Solo-Operator →](https://github.com/latifarxrf/valatris-works#2-framework-solusi-solo-operator--retainer-umkm) |
-| **Short-Form Video (15s)** | Reels & TikTok | High-Retention Script | [Lihat Contoh Skrip Video →](https://github.com/latifarxrf/valatris-works#3-sampel-skrip-video-pendek-high-retention-15s) |
-
-👉 **Detail lengkap seluruh studi kasus tersedia di repositori:** **[latifarxrf/valatris-works](https://github.com/latifarxrf/valatris-works)**
+- **Computational Materials & MD Automation:** Modular parsers, distribution-aware interfacial statistics, and automated visualization for multi-replica GROMACS workflows.
+- **Experimental Characterization Data Plumbing:** Converting heterogeneous laboratory exports (XRD, FTIR/Raman, DSC/TGA, microscopy) into schema-validated, FAIR-ready datasets (`Pydantic`, `Parquet`, `HDF5`).
+- **Small-Data R&D & Process–Structure–Property Analytics:** Applying data contracts, uncertainty-aware modeling, and reproducible QC to low-N materials and formulation workflows.
 
 ---
 
-## 🛠️ Stack & Tools
+### Featured Engineering Repository
 
-- **Content & Copy:** Copywriting, Storytelling, Viral Hooks, SEO Copy
-- **Video & Media:** Short-Form Video Direction, HyperFrames, Animated Captions, Edge-TTS
-- **AI Automation:** OpenCode Agent Workflows, Multi-Agent Systems, OmniRoute, Python Automation
-- **Platforms:** Instagram, TikTok, LinkedIn, Threads, YouTube Shorts, Buffer
+| Repository | Domain | Highlights |
+| :--- | :--- | :--- |
+| [**`gmx-interface-pipeline`**](https://github.com/latifarxrf/gmx-interface-pipeline) | Computational Materials / MD | NDA-safe Python pipeline (`NumPy`, `Pandas`, `Matplotlib`, `pytest`, GitHub Actions CI) for automated multi-replica GROMACS `.xvg` extraction, median/IQR interfacial contact occupancy, z-density integration, and 300 DPI comparative figures. |
+
+---
+
+### Open-Source Roadmap (Materials & Scientific Data Engineering)
+
+1. **`gmx-interface-pipeline`** *(Live)* — Automated multi-replica GROMACS interfacial MD analysis & publication visualization.
+2. **`mat-char-fair`** *(Planned)* — Multi-vendor experimental characterization parser (XRD, FTIR/Raman, DSC/TGA) with Pydantic schema validation, FAIR Parquet/JSON export, and automated peak/baseline QC.
+3. **`mat-formulation-opt`** *(Planned)* — Small-data Process–Structure–Property pipeline combining DuckDB/Parquet data contracts with uncertainty-aware Bayesian optimization for materials & energy storage R&D.
 
 ---
 
-## 📬 Let's Connect & Collaborate
+### Technical Stack
 
-- 💼 **Open for Freelance & Contract Projects** (Retainer / One-off)
-- 📍 Surabaya, Indonesia (Available for Remote Global Work)
-- 📸 **Instagram:** [@valatris.works](https://instagram.com)
-- 📂 **Portfolio Hub:** [valatris-works](https://github.com/latifarxrf/valatris-works)
+- **Languages:** Python, SQL, Bash *(exploring Rust for high-throughput scientific file parsing)*
+- **Scientific & Data:** NumPy, Pandas, SciPy, Matplotlib, pytest, DuckDB, Parquet, Pydantic, GROMACS
+- **Engineering & Reproducibility:** Git, GitHub Actions CI, Linux/WSL, Docker, CLI tooling
 
 ---
-*Powered by autonomous AI agent workflows — built with passion.*
+
+### Location & Availability
+
+Based in **Surabaya, Indonesia (GMT+7)** — open to global R&D collaborations, materials/scientific data engineering roles, and graduate research opportunities.
